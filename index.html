@@ -2,42 +2,82 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>Casualties Unknown 联机Mod下载站</title>
+    <meta name="description" content="Casualties Unknown 联机Mod下载站，提供 Casualties: Together 完整版与原版 Multiplayer mod 的 ZIP 直链下载、GitHub 原链接、更新日志与安装教程。">
+    <title>Casualties Unknown 联机Mod下载站 | ZIP直链 · 双版本 · 安装教程</title>
     <style>
         body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; background: #f5f5f5; }
         h1 { color: #333; }
-        .card { background: White; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .card { background: white; border-radius: 8px; padding: 20px; margin: 20px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
         .btn { display: inline-block; background: #2ea44f; color: white; padding: 10px 20px; text-decoration: none; border-radius: 6px; margin: 5px 5px 5px 0; }
         .btn.secondary { background: #6e7781; }
         .warn { background: #fff8c5; border-left: 4px solid #d4a72c; padding: 12px; margin: 20px 0; }
+        pre { white-space: pre-wrap; font-family: inherit; background: #f6f8fa; padding: 12px; border-radius: 6px; }
     </style>
 </head>
 <body>
 
     <h1>Casualties Unknown 联机Mod下载站</h1>
-    
+
     <div class="warn">
-        ⚠️ 安装前请务必备份游戏目录和存档（尤其是 mp_save、sp_save 文件夹）。
+        ⚠️ 安装前请务必备份游戏目录和存档（尤其是 mp_save、sp_save 文件夹）。<br>
+        如果下方下载按钮失效（404），说明作者已发布新版本，请点击对应卡片的“GitHub 原链接”前往 Releases 页面下载最新文件。
     </div>
 
     <div class="card">
-        <h2>Casualties: Together</h2>
-        <p>游戏内可直接更新</p>
-        <a class="btn" href="https://github.com/ZarithCloudStar/casualties-together-fullgame-port/releases/download/v5.5.5-cu-port-bugfix1/CasualtiesTogether-Fullgame-5.5.5-cu-port-bugfix1.zip">正式版下载最新5.5.5-cu-port-bugfix1</a>
+        <h2>Casualties: Together（修改版 / 完整包）</h2>
+        <p>游戏内可直接更新。解压即用，适合新手。</p>
+        <a class="btn" href="https://github.com/ZarithCloudStar/casualties-together-fullgame-port/releases/download/v5.5.5-cu-port-bugfix1/CasualtiesTogether-Fullgame-5.5.5-cu-port-bugfix1.zip">下载最新 5.5.5-cu-port-bugfix1</a>
         <a class="btn secondary" href="https://github.com/ZarithCloudStar/casualties-together-fullgame-port">GitHub 原链接</a>
     </div>
 
     <div class="card">
-        <h2>Multiplayer mod</h2>
-        <p>游戏内可能无法更新！</p>
-        <a class="btn" href="https://github.com/creaturefeaturelarry/casualties-together/releases/download/v5.5.5/MPMod_5.5.5_fullgame1.0.2_bepinex5.4.23.5.zip">正式版下载最新5.5.5</a>
+        <h2>Multiplayer mod（原版 / 需 BepInEx）</h2>
+        <p>游戏内可能无法更新！需要先安装 BepInEx 框架。</p>
+        <a class="btn" href="https://github.com/creaturefeaturelarry/casualties-together/releases/download/v5.5.5/MPMod_5.5.5_fullgame1.0.2_bepinex5.4.23.5.zip">下载最新 5.5.5</a>
+        <a class="btn" href="https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip">下载 BepInEx 5.4.23.5</a>
         <a class="btn secondary" href="https://github.com/creaturefeaturelarry/casualties-together">GitHub 原链接</a>
     </div>
 
     <div class="card">
-        <h2>更新日志</h2>
-        <p>请访问上述 GitHub 链接查看最新更新说明。</p>
+        <h2>安装教程</h2>
+        <h3>修改版（ZarithCloudStar 完整包）</h3>
+        <ol>
+            <li>下载上方 ZIP 文件并解压。</li>
+            <li>将解压出的所有内容复制到游戏根目录（<code>CasualtiesUnknown.exe</code> 所在文件夹）。</li>
+            <li>提示覆盖时选择“是”。</li>
+            <li>启动游戏，进入多人菜单即可。</li>
+        </ol>
+        <h3>原版（creaturefeaturelarry，需 BepInEx）</h3>
+        <ol>
+            <li>先安装 BepInEx 5.4.23.5 到游戏根目录（<a href="https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip">点此下载</a>）。</li>
+            <li>下载上方 ZIP 并解压。</li>
+            <li>将 ZIP 内 <code>mod</code> 文件夹中的内容放入游戏根目录。</li>
+            <li>启动游戏一次，确认 BepInEx 控制台正常加载 Mod。</li>
+        </ol>
     </div>
+
+    <div class="card">
+        <h2>更新日志</h2>
+        <h3>修改版 (ZarithCloudStar)</h3>
+        <pre id="log-full">加载中...</pre>
+        <h3>原版 (creaturefeaturelarry)</h3>
+        <pre id="log-original">加载中...</pre>
+    </div>
+
+    <script>
+    async function loadLog(repo, elementId) {
+        try {
+            const res = await fetch(`https://api.github.com/repos/${repo}/releases/latest`);
+            if (!res.ok) throw new Error('请求失败');
+            const data = await res.json();
+            document.getElementById(elementId).textContent = data.body || '（该版本没有填写更新说明）';
+        } catch (e) {
+            document.getElementById(elementId).textContent = '获取失败，请直接访问 GitHub 查看。';
+        }
+    }
+    loadLog('ZarithCloudStar/casualties-together-fullgame-port', 'log-full');
+    loadLog('creaturefeaturelarry/casualties-together', 'log-original');
+    </script>
 
 </body>
 </html>
